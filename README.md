@@ -2,7 +2,8 @@
 
 A parameterizable asynchronous FIFO written in Verilog that transfers data safely between two independent clock domains. It follows Clifford Cummings' architecture: binary pointer → Gray pointer → 2-FF synchronizer → full/empty logic.
 
-<!-- CHÈN HÌNH: block diagram -->
+<img width="587" height="422" alt="image" src="https://github.com/user-attachments/assets/86ed09d7-8cdf-4c36-afd0-e167e4d0faa3" />
+
 
 ## 1. Project Overview & Status
 
