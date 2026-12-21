@@ -28,6 +28,8 @@ Asyn_FIFO_CDC/
 │   ├── sim/
 │   │   ├── Makefile
 │   │   ├── compile.f
+│   │   ├── rtl.f
+│   │   ├── tb.f
 │   │   ├── pat.list
 │   │   ├── run.csh
 │   │   └── report.csh
@@ -39,6 +41,9 @@ Asyn_FIFO_CDC/
 │   ├── Design_Spec/
 │   └── Verification_Plan/
 ├── report/
+│   └── coverage/
+│       ├── summary_report.txt
+│       └── detail_report.txt
 └── README.md
 ```
 
