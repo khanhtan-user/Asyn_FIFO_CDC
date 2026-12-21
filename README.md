@@ -124,23 +124,7 @@ A write is accepted when `wr_inc && !wr_full`; a read is accepted when `rd_inc &
 
 ### 5.1 Simulation Results
 
-#### rst_chk.v (reset)
-
-<img width="600" alt="rst_chk log" src="https://github.com/user-attachments/assets/35a5885d-cce2-449c-8950-3dc90e135c2a" />
-
-<img width="900" alt="rst_chk waveform" src="https://github.com/user-attachments/assets/f5efacab-d5b6-405a-bac9-62de6738f001" />
-
-#### write_chk.v (write path)
-
-<img width="500" alt="write_chk log" src="https://github.com/user-attachments/assets/f1632a84-e29e-4941-a73c-d20cf4d075f9" />
-
-<img width="900" alt="write_chk waveform" src="https://github.com/user-attachments/assets/5ae391a8-a566-4059-acdf-554c1c9e3282" />
-
-#### read_chk.v (read path)
-
-<img width="500" alt="read_chk log" src="https://github.com/user-attachments/assets/53866525-2a73-4109-9656-2b760b276441" />
-
-<img width="900" alt="read_chk waveform" src="https://github.com/user-attachments/assets/0653bf9f-7e81-4796-bb48-c290b278429e" />
+ 
 ### 5.2 Coverage
 
 Coverage results will be added after the regression is complete.
