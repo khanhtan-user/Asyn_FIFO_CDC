@@ -120,8 +120,11 @@ A write is accepted when `wr_inc && !wr_full`; a read is accepted when `rd_inc &
 ### 5.1 Simulation Results
 
 **rst_chk.v** (reset)
+<img width="325" height="427" alt="image" src="https://github.com/user-attachments/assets/f1632a84-e29e-4941-a73c-d20cf4d075f9" />
+<img width="889" height="439" alt="image" src="https://github.com/user-attachments/assets/5ae391a8-a566-4059-acdf-554c1c9e3282" />
 
-<!-- CHÈN HÌNH: waveform rst_chk -->
+
+
 
 **write_chk.v** (write path)
 
