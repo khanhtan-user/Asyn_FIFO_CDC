@@ -1,0 +1,575 @@
+Coverage Report Summary Data by instance
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[7]/u/u_sync_r2w
+=== Design Unit: work.sync_r2w
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         16        16         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[7]/u/u_sync_w2r
+=== Design Unit: work.sync_w2r
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         16        16         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[7]/u/u_wr_ptr_full
+=== Design Unit: work.wr_ptr_full
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         36        36         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[7]/u/u_rd_ptr_empty
+=== Design Unit: work.rd_ptr_empty
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         36        36         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[7]/u/u_fifo_mem
+=== Design Unit: work.fifo_mem
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         32        32         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[7]/u
+=== Design Unit: work.async_fifo_top
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[6]/u/u_sync_r2w
+=== Design Unit: work.sync_r2w
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         24        24         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[6]/u/u_sync_w2r
+=== Design Unit: work.sync_w2r
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         24        24         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[6]/u/u_wr_ptr_full
+=== Design Unit: work.wr_ptr_full
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         52        52         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[6]/u/u_rd_ptr_empty
+=== Design Unit: work.rd_ptr_empty
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         52        52         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[6]/u/u_fifo_mem
+=== Design Unit: work.fifo_mem
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         10        10         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[6]/u
+=== Design Unit: work.async_fifo_top
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         96        96         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[5]/u/u_sync_r2w
+=== Design Unit: work.sync_r2w
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         12        12         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[5]/u/u_sync_w2r
+=== Design Unit: work.sync_w2r
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         12        12         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[5]/u/u_wr_ptr_full
+=== Design Unit: work.wr_ptr_full
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         28        28         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[5]/u/u_rd_ptr_empty
+=== Design Unit: work.rd_ptr_empty
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         28        28         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[5]/u/u_fifo_mem
+=== Design Unit: work.fifo_mem
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         10        10         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[5]/u
+=== Design Unit: work.async_fifo_top
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         48        48         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[4]/u/u_sync_r2w
+=== Design Unit: work.sync_r2w
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         28        28         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[4]/u/u_sync_w2r
+=== Design Unit: work.sync_w2r
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         28        28         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[4]/u/u_wr_ptr_full
+=== Design Unit: work.wr_ptr_full
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         60        60         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[4]/u/u_rd_ptr_empty
+=== Design Unit: work.rd_ptr_empty
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         60        60         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[4]/u/u_fifo_mem
+=== Design Unit: work.fifo_mem
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[4]/u
+=== Design Unit: work.async_fifo_top
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                        112       112         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[3]/u/u_sync_r2w
+=== Design Unit: work.sync_r2w
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         24        24         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[3]/u/u_sync_w2r
+=== Design Unit: work.sync_w2r
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         24        24         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[3]/u/u_wr_ptr_full
+=== Design Unit: work.wr_ptr_full
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         52        52         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[3]/u/u_rd_ptr_empty
+=== Design Unit: work.rd_ptr_empty
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         52        52         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[3]/u/u_fifo_mem
+=== Design Unit: work.fifo_mem
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[3]/u
+=== Design Unit: work.async_fifo_top
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         96        96         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[2]/u/u_sync_r2w
+=== Design Unit: work.sync_r2w
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         20        20         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[2]/u/u_sync_w2r
+=== Design Unit: work.sync_w2r
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         20        20         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[2]/u/u_wr_ptr_full
+=== Design Unit: work.wr_ptr_full
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         44        44         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[2]/u/u_rd_ptr_empty
+=== Design Unit: work.rd_ptr_empty
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         44        44         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[2]/u/u_fifo_mem
+=== Design Unit: work.fifo_mem
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         32        32         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[2]/u
+=== Design Unit: work.async_fifo_top
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         80        80         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[1]/u/u_sync_r2w
+=== Design Unit: work.sync_r2w
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         20        20         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[1]/u/u_sync_w2r
+=== Design Unit: work.sync_w2r
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         20        20         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[1]/u/u_wr_ptr_full
+=== Design Unit: work.wr_ptr_full
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         44        44         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[1]/u/u_rd_ptr_empty
+=== Design Unit: work.rd_ptr_empty
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         44        44         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[1]/u/u_fifo_mem
+=== Design Unit: work.fifo_mem
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         16        16         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[1]/u
+=== Design Unit: work.async_fifo_top
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         80        80         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[0]/u/u_sync_r2w
+=== Design Unit: work.sync_r2w
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         16        16         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[0]/u/u_sync_w2r
+=== Design Unit: work.sync_w2r
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         16        16         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[0]/u/u_wr_ptr_full
+=== Design Unit: work.wr_ptr_full
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         36        36         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[0]/u/u_rd_ptr_empty
+=== Design Unit: work.rd_ptr_empty
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         36        36         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[0]/u/u_fifo_mem
+=== Design Unit: work.fifo_mem
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         16        16         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/cfg[0]/u
+=== Design Unit: work.async_fifo_top
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/dut/u_sync_r2w
+=== Design Unit: work.sync_r2w
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         16        16         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/dut/u_sync_w2r
+=== Design Unit: work.sync_w2r
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       5         5         0   100.00%
+    Toggles                         16        16         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/dut/u_wr_ptr_full
+=== Design Unit: work.wr_ptr_full
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         36        36         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/dut/u_rd_ptr_empty
+=== Design Unit: work.rd_ptr_empty
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                      1         1         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         36        36         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/dut/u_fifo_mem
+=== Design Unit: work.fifo_mem
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         16        16         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo/dut
+=== Design Unit: work.async_fifo_top
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      4         4         0   100.00%
+    Statements                       4         4         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /tb_async_fifo
+=== Design Unit: work.tb_async_fifo
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                       547       378       169    69.10%
+    Conditions                     302        42       260    13.90%
+    Expressions                     56        56         0   100.00%
+    Statements                    1375      1210       165    88.00%
+    Toggles                      11052      3121      7931    28.23%
+
+
+Total Coverage By Instance (filtered view): 63.63%
+
