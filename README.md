@@ -9,7 +9,7 @@ A parameterizable asynchronous FIFO written in Verilog that transfers data safel
 
 * **Design specification:** [`docx/Design_Spec/`](docx/Design_Spec/)
 * **Verification plan:** [`docx/Verification_Plan/`](docx/Verification_Plan/)
-* **Status:** in progress. 30 verification items: 9 passed, 0 failed, 21 not yet run.
+* **Status:** in progress. 27 verification items: 26 passed, 0 failed, 1 not yet run (ADDR_WIDTH = 1, unsupported by spec; elaboration error still to be confirmed). 18/18 testcases pass in Questa; DUT code coverage is 100 %.
 
 ### Repository Structure
 
@@ -36,7 +36,23 @@ Asyn_FIFO_CDC/
 │   └── testcases/
 │       ├── rst_chk.v
 │       ├── write_chk.v
-│       └── read_chk.v
+│       ├── read_chk.v
+│       ├── read_empty_test.v
+│       ├── rdata_hold_test.v
+│       ├── empty_latency_test.v
+│       ├── full_latency_test.v
+│       ├── boundary_test.v
+│       ├── simul_full_test.v
+│       ├── simul_empty_test.v
+│       ├── concurrent_wr_fast_test.v
+│       ├── concurrent_rd_fast_test.v
+│       ├── rate_sweep_test.v
+│       ├── burst_test.v
+│       ├── reset_both_test.v
+│       ├── data_pattern_test.v
+│       ├── fifo_random_test.v
+│       ├── param_random_test.v
+│       └── fifo_model.v       (shared reference model, include-only)
 ├── docx/
 │   ├── Design_Spec/
 │   └── Verification_Plan/
@@ -79,7 +95,7 @@ A write is accepted when `wr_inc && !wr_full`; a read is accepted when `rd_inc &
 | Parameter | Default | Description |
 |---|---|---|
 | `DATA_WIDTH` | 8 | Word width |
-| `ADDR_WIDTH` | 3 | Address width; depth = 2^`ADDR_WIDTH` (use 2 or more) |
+| `ADDR_WIDTH` | 3 | Address width; depth = 2^`ADDR_WIDTH` (use 2 or more; ADDR_WIDTH = 1 is not supported and fails at elaboration) |
 
 <details>
 <summary><b>Interface signals</b></summary>
@@ -103,38 +119,63 @@ A write is accepted when `wr_inc && !wr_full`; a read is accepted when `rd_inc &
 
 ## 5. Verification Strategy
 
-* **Methodology:** directed and random tests in pure Verilog, using tasks and an error counter.
+* **Methodology:** directed, directed-random and random tests in pure Verilog (no SystemVerilog, no UVM), using tasks, an error counter and a reference model (circular buffer) shared through `testcases/fifo_model.v`. The testbench `tb/testbench.v` is not changed by the tests.
+* **Mutation check:** every RTL bug injected on purpose (ungated write, wrong full compare, 1-FF synchronizer, flags from current pointers, and others) is caught by at least one test.
 * **Simulator:** Questa 2025.2.
 * **Default clocks:** `wr_clk` 10 ns, `rd_clk` 14 ns.
 
 | Group | Items | Passed | Failed | Not yet |
 |---|---|---|---|---|
-| Reset | 2 | 1 | 0 | 1 |
+| Reset | 2 | 2 | 0 | 0 |
 | Write path | 4 | 4 | 0 | 0 |
-| Read path | 5 | 3 | 0 | 2 |
-| Flags and latency | 5 | 0 | 0 | 5 |
-| Concurrent traffic | 4 | 0 | 0 | 4 |
-| CDC and pointers | 3 | 1 | 0 | 2 |
-| Data integrity | 1 | 0 | 0 | 1 |
-| Parameter configurations | 4 | 0 | 0 | 4 |
-| Random and stress | 2 | 0 | 0 | 2 |
-| **Total** | **30** | **9** | **0** | **21** |
+| Read path | 5 | 5 | 0 | 0 |
+| Flags and latency | 5 | 5 | 0 | 0 |
+| Concurrent traffic | 4 | 4 | 0 | 0 |
+| CDC and pointers | 3 | 3 | 0 | 0 |
+| Data integrity | 1 | 1 | 0 | 0 |
+| Parameter configurations | 2 | 1 | 0 | 1 |
+| Random and stress | 1 | 1 | 0 | 0 |
+| **Total** | **27** | **26** | **0** | **1** |
 
-**Coverage goals:** 100% code coverage (line, statement, branch, condition, toggle) or every hole explained. Functional coverage is planned with counters in a reference model.
+**Coverage goals:** 100 % code coverage (statement, branch, expression, toggle) on the DUT, or every hole explained. Functional coverage is counted in the reference model (occupancy histogram, flag rise and fall counts); no covergroups are used.
 
 ### 5.1 Simulation Results
 
- 
+Questa 2025.2, regression of 18 testcases (`report.csh`):
+
+| Testcase | Verifies | Result |
+|---|---|---|
+| rst_chk | Async reset of each domain | PASSED |
+| write_chk | Single write, fill, overflow, pointer wrap | PASSED |
+| read_chk | Single read, drain, pointer wrap | PASSED |
+| read_empty_test | Read when empty, rdata hold after reset | PASSED |
+| rdata_hold_test | rdata holds without an accepted read | PASSED |
+| empty_latency_test | `rd_empty` deassert latency (3 rd_clk edges) | PASSED |
+| full_latency_test | `wr_full` deassert latency (3 wr_clk edges) | PASSED |
+| boundary_test | L-1 / L and 1 / 0 words | PASSED |
+| simul_full_test | Simultaneous write and read when full | PASSED |
+| simul_empty_test | Simultaneous write and read when empty | PASSED |
+| concurrent_wr_fast_test | Concurrent traffic, writer faster | PASSED |
+| concurrent_rd_fast_test | Concurrent traffic, reader faster | PASSED |
+| rate_sweep_test | 9 write/read rate combinations | PASSED |
+| burst_test | Back-to-back burst, pointer wrap | PASSED |
+| reset_both_test | Reset of both domains during operation | PASSED |
+| data_pattern_test | Data patterns over all cells | PASSED |
+| fifo_random_test | 120000 random words, 8 phases, `+seed` | PASSED |
+| param_random_test | 8 parameter configurations in one run | PASSED |
+
 ### 5.2 Coverage
 
-Coverage results will be added after the regression is complete.
+DUT code coverage after merging all 18 testcases (`make gen_cov`, report in `report/coverage/`):
 
 | Type | Result | Notes |
 |---|---|---|
-| Statement | TBD | |
-| Branch | TBD | |
-| Condition | TBD | |
-| Toggle | TBD | |
+| Statement | 100 % | All DUT modules, default and 8 parameter configurations |
+| Branch | 100 % | |
+| Expression | 100 % | |
+| Toggle | 100 % | |
+
+The testbench and testcase files are not counted: their unhit branches are the failure paths of the checks, which never run when the RTL is correct.
 
 ## 6. How to Run
 
@@ -143,8 +184,10 @@ Requirements: Questa on Linux (or WSL).
 ```bash
 cd src/sim
 make all TESTNAME=write_chk    # run one testcase
-./run.csh                      # run all testcases
-./report.csh                   # pass/fail summary
+./run.csh                      # run all testcases in pat.list
+csh report.csh                 # pass/fail summary
+./run.csh cov                  # run with coverage
+make gen_cov                   # merge and write coverage reports
 ```
 
 ## 7. Author
