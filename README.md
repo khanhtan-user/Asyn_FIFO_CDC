@@ -120,19 +120,21 @@ A write is accepted when `wr_inc && !wr_full`; a read is accepted when `rd_inc &
 ### 5.1 Simulation Results
 
 **rst_chk.v** (reset)
-<img width="325" height="427" alt="image" src="https://github.com/user-attachments/assets/f1632a84-e29e-4941-a73c-d20cf4d075f9" />
-<img width="889" height="439" alt="image" src="https://github.com/user-attachments/assets/5ae391a8-a566-4059-acdf-554c1c9e3282" />
-
-
+<img width="319" height="184" alt="image" src="https://github.com/user-attachments/assets/35a5885d-cce2-449c-8950-3dc90e135c2a" />
+<img width="905" height="437" alt="image" src="https://github.com/user-attachments/assets/f5efacab-d5b6-405a-bac9-62de6738f001" />
 
 
 **write_chk.v** (write path)
 
-<!-- CHÈN HÌNH: waveform write_chk -->
+<img width="325" height="427" alt="image" src="https://github.com/user-attachments/assets/f1632a84-e29e-4941-a73c-d20cf4d075f9" />
+<img width="889" height="439" alt="image" src="https://github.com/user-attachments/assets/5ae391a8-a566-4059-acdf-554c1c9e3282" />
+
 
 **read_chk.v** (read path)
+<img width="277" height="419" alt="image" src="https://github.com/user-attachments/assets/53866525-2a73-4109-9656-2b760b276441" />
+<img width="901" height="452" alt="image" src="https://github.com/user-attachments/assets/0653bf9f-7e81-4796-bb48-c290b278429e" />
 
-<!-- CHÈN HÌNH: waveform read_chk -->
+
 
 ### 5.2 Coverage
 
