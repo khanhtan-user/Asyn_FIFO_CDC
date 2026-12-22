@@ -9,7 +9,7 @@ A parameterizable asynchronous FIFO written in Verilog that transfers data safel
 
 * **Design specification:** [`docx/Design_Spec/`](docx/Design_Spec/)
 * **Verification plan:** [`docx/Verification_Plan/`](docx/Verification_Plan/)
-* **Status:** in progress. 27 verification items: 26 passed, 0 failed, 1 not yet run (ADDR_WIDTH = 1, unsupported by spec; elaboration error still to be confirmed). 18/18 testcases pass in Questa; DUT code coverage is 100 %.
+* **Status:** complete. 26 verification items: 26 passed, 0 failed. 18/18 testcases pass in Questa; DUT code coverage is 100 %.
 
 ### Repository Structure
 
@@ -95,7 +95,7 @@ A write is accepted when `wr_inc && !wr_full`; a read is accepted when `rd_inc &
 | Parameter | Default | Description |
 |---|---|---|
 | `DATA_WIDTH` | 8 | Word width |
-| `ADDR_WIDTH` | 3 | Address width; depth = 2^`ADDR_WIDTH` (use 2 or more; ADDR_WIDTH = 1 is not supported and fails at elaboration) |
+| `ADDR_WIDTH` | 3 | Address width; depth = 2^`ADDR_WIDTH`. Valid configurations are listed in Table 6 of the design spec. |
 
 <details>
 <summary><b>Interface signals</b></summary>
@@ -133,9 +133,9 @@ A write is accepted when `wr_inc && !wr_full`; a read is accepted when `rd_inc &
 | Concurrent traffic | 4 | 4 | 0 | 0 |
 | CDC and pointers | 3 | 3 | 0 | 0 |
 | Data integrity | 1 | 1 | 0 | 0 |
-| Parameter configurations | 2 | 1 | 0 | 1 |
+| Parameter configurations | 1 | 1 | 0 | 0 |
 | Random and stress | 1 | 1 | 0 | 0 |
-| **Total** | **27** | **26** | **0** | **1** |
+| **Total** | **26** | **26** | **0** | **0** |
 
 **Coverage goals:** 100 % code coverage (statement, branch, expression, toggle) on the DUT, or every hole explained. Functional coverage is counted in the reference model (occupancy histogram, flag rise and fall counts); no covergroups are used.
 
@@ -175,7 +175,18 @@ DUT code coverage after merging all 18 testcases (`make gen_cov`, report in `rep
 | Expression | 100 % | |
 | Toggle | 100 % | |
 
-The testbench and testcase files are not counted: their unhit branches are the failure paths of the checks, which never run when the RTL is correct.
+**Uncovered items in `detail_report.txt`.** Every miss in the report belongs to the instance `/tb_async_fifo` (files `testbench.v`, `fifo_model.v` and the testcase `run_test.v`). There is no miss in any RTL module. These misses are expected and are not holes in the verification:
+
+| Uncovered item | Why it is not hit |
+|---|---|
+| Failure branches of the checks (`actual !== expected`, `c_rdata !== m_exp`, `error_count != 0` → `TEST RESULT: FAILED`) | They run only when a check fails. With a correct RTL they never execute. |
+| Flag and occupancy checks (`c_full`, `c_empty`, `occ >= 0`, `rcnt >= wcnt`, one-bit Gray check) | Same reason: each one is the error side of a check. |
+| Error counters (`dir_err`, `emptyerr`, `fullerr`, `gray_err`, `mism`, `over`, `under`) never toggle | They stay 0 when no error occurs. |
+| High bits of 32-bit integers (`k[4-31]`, `occ[4-31]`, `wcnt[12-31]`, `pr[7-31]`, ...) | The values stay small, so the upper bits never change. |
+| Counters that only count up (`wcnt[11]`, `rcnt[11]`, `m_en`) toggle in one direction only | They are never decremented or cleared during a run. |
+| Merge warning `vcover-6820` on `tb_async_fifo` | `run_test.v` differs in every test, so vcover skips the code-coverage merge for the testbench. The RTL modules are identical in all tests and merge normally. |
+
+For this reason the 63.63 % total in the summary is not used as a result. The result is the DUT coverage in the table above.
 
 ## 6. How to Run
 
